@@ -15,7 +15,7 @@ wsServer.on('connection', function(socket) {
         // socket.send("Take this back: " + msg);
 
         wsServer.clients.forEach(function (client){
-            client.send("Someone said: " + msg);
+            client.send(msg);
         })
     })
 });
