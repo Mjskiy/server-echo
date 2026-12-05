@@ -21,4 +21,4 @@ wsServer.on('connection', function(socket) {
 });
 
 
-console.log((new Date()) + ' Server is listening on port ' + PORT);
+console.log((new Date()) + ' Server is listening on port ' + Port);
